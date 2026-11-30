@@ -1,3 +1,19 @@
+# Ignore the entire .ssh directory anywhere in the repo
+.ssh/
+
+# Or ignore .ssh only at the repository root
+/.ssh/
+
+# Ignore common SSH private/public key files and certificates
+id_rsa*
+id_ed25519*
+id_ecdsa*
+id_dsa*
+*.pem
+*.ppk
+*.key
+authorized_keys
+known_hosts
 # 3dPrinter related Files
 .fluidd.json
 .mainsail.json
